@@ -1,12 +1,10 @@
-waypoints = "".join("roygbv")
+waypoints = "roygbv"
 cur = "r"
 
 with open("input.txt") as f:
-    s = f.read()
+    s = f.read().strip()
     count = 0
     for i in s:
-        if i not in waypoints:
-            continue
         c1 = waypoints.index(cur) + 1
         c2 = waypoints.index(i.strip()) + 1
         if c2 > c1:
