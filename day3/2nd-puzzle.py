@@ -28,7 +28,7 @@ with open(file, "r") as f:
 
 count2 = 0
 
-with open("input8.txt", "r") as f:
+with open(file, "r") as f:
     row = 0
     column = 0
     data = f.readlines()
